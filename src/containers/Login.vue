@@ -782,7 +782,6 @@ figure {
         transform: none;
       }
     }
-
   }
 
   &-sem {
