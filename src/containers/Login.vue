@@ -393,11 +393,9 @@ export default defineComponent({
 }
 
 .top-sec {
-  // background: url('@/assets/images/landing_new/top_rect.svg'); // TODO delete
   background-repeat: no-repeat;
   background-size: 100% auto;
   overflow: hidden;
-  // padding-top: 6.25rem; // TODO delete
 
   @media (max-width: $large-breakpoint) {
     padding-top: 0;
@@ -490,11 +488,14 @@ input {
   width: 100%;
   padding: 1rem 2rem;
   color: $white;
+  transition: all 100ms;
   &:hover,
   &:focus,
   &:active {
-    border-color: #0e6561;
-    background-color: #0e6561;
+    border-color: #13807c;
+    background-color: white;
+    color: #13807c;
+    opacity: 1;
   }
 
   &--top {
@@ -562,10 +563,6 @@ input {
   color: $black;
   display: flex;
   justify-content: center;
-  // margin-top: 8rem; // TODO delete
-  // max-width: 1600px;
-  // margin-left: auto;
-  // margin-right: auto;
 
   @media (max-width: $large-breakpoint) {
     flex-direction: column;
@@ -656,10 +653,7 @@ figure {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
   height: auto;
-  transform: none;
-  left: 0px;
   margin-right: -32px;
   max-width: 100%;
   width: 950px;
@@ -747,26 +741,6 @@ figure {
     }
 
     &:has(.track-text) {
-      margin-top: 400px;
-      transform: translateY(-150px);
-
-      @media (max-width: $large-breakpoint) {
-        margin-top: 0;
-        transform: none;
-      }
-    }
-
-    &:has(.multiple-text) {
-      margin-top: 500px;
-      transform: translateY(-100px);
-
-      @media (max-width: $large-breakpoint) {
-        margin-top: 0;
-        transform: none;
-      }
-    }
-
-    &:has(.track-text) {
       margin-top: 450px;
       margin-left: 950px;
       transform: translateY(-150px);
@@ -794,11 +768,21 @@ figure {
         }
 
         strong {
-          // white-space: nowrap;
           display: inline;
         }
       }
     }
+
+    &:has(.multiple-text) {
+      margin-top: 500px;
+      transform: translateY(-100px);
+
+      @media (max-width: $large-breakpoint) {
+        margin-top: 0;
+        transform: none;
+      }
+    }
+
   }
 
   &-sem {
@@ -1002,69 +986,6 @@ html {
   }
 }
 
-.container-fluid.center {
-  margin-bottom: 10vh;
-  margin-top: -10vh;
-
-  &:last-child {
-    margin-bottom: 0;
-  }
-
-  &:has(.semester-text) {
-    margin-bottom: -15vh;
-    margin-top: -20vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-
-  &:has(.generate-text) {
-    margin-bottom: -20vh;
-    margin-top: -25vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-
-  &:has(.saved-text) {
-    margin-bottom: -15vh;
-    margin-top: -20vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-}
-
-.container-fluid.plan:has(.track-text) {
-  margin-bottom: 6rem;
-  margin-top: 10rem;
-}
-
-.container-fluid.plan:has(.multiple-text) {
-  margin-bottom: -20rem;
-  margin-top: 15rem;
-}
-
-.container-fluid.plan:has(.notes-text) {
-  margin-bottom: 2rem;
-  margin-top: 7.5rem;
-
-  @media (max-width: $large-breakpoint) {
-    margin-bottom: 4rem;
-  }
-}
-
-.container-fluid.plan:has(.drag-text) {
-  margin-bottom: 6rem;
-  margin-top: -18rem;
-}
-
 /* Add more specific mobile styling */
 @media (max-width: 768px) {
   .plan-head {
@@ -1142,15 +1063,6 @@ html {
     padding: 1.5rem;
   }
 }
-
-/* Make new-way section spacing more responsive */ // TODO review deletion
-// .new-way {
-//   margin-top: 5vw;
-
-//   @media (max-width: $large-breakpoint) {
-//     margin-top: 2rem;
-//   }
-// }
 
 /* Make "Plan Your Semesters" section match others */
 .semester:has(.semester-text) {
@@ -1240,7 +1152,7 @@ html {
 }
 
 /* Improve mobile layout for feature text */
-@media (max-width: 1200px) {
+@media (max-width: $large-breakpoint) {
   .tasks {
     display: flex;
     flex-direction: column;
@@ -1306,7 +1218,7 @@ html {
 }
 
 /* Specific fix for feature descriptions in the screenshot */
-@media (max-width: 1200px) {
+@media (max-width: $large-breakpoint) {
   /* Add space between features */
   .tasks {
     margin-bottom: 2.5rem;
@@ -1339,7 +1251,6 @@ html {
   gap: 3rem;
   padding: 4rem 2rem;
   margin-bottom: 4rem;
-  overflow: hidden;
   width: 100%;
   overflow: visible;
   position: relative;
@@ -1509,8 +1420,7 @@ html {
   .schedule-centered,
   .container-fluid img:not(.sub--task),
   .feature-section img:not(.sub--task),
-  .drag img:not(.sub--task),
-  .semester img:not(.sub--task) {
+  .drag img:not(.sub--task) {
     display: none !important;
   }
 
