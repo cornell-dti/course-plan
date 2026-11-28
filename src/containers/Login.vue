@@ -9,97 +9,97 @@
     <div class="landing top-sec">
       <!--PLAN AHEAD-->
       <div class="container hero">
-      <div class="container p-0 m-0 hero-cta">
-        <div class="row top-bar phonepad no-gutters">
-          <div class="col">
-            <div class="row no-gutters top-section">
-              <h1 class="plan-head mt-5">
-                <div>Schedule Smarter</div>
-                <div>Plan Ahead</div>
-              </h1>
-            </div>
-            <div class="row no-gutters top-section">
-              <div class="plan-subhead">
-                <div>
-                  Introducing the <span class="highlight">newest</span> and
-                  <span class="highlight">easiest</span>
+        <div class="container p-0 m-0 hero-cta">
+          <div class="row top-bar phonepad no-gutters">
+            <div class="col">
+              <div class="row no-gutters top-section">
+                <h1 class="plan-head mt-5">
+                  <div>Schedule Smarter</div>
+                  <div>Plan Ahead</div>
+                </h1>
+              </div>
+              <div class="row no-gutters top-section">
+                <div class="plan-subhead">
+                  <div>
+                    Introducing the <span class="highlight">newest</span> and
+                    <span class="highlight">easiest</span>
+                  </div>
+                  <div>way to <span class="highlight">plan your courses</span> at Cornell</div>
                 </div>
-                <div>way to <span class="highlight">plan your courses</span> at Cornell</div>
+              </div>
+              <div class="row justify-content-center">
+                <div class="col top-section">
+                  <button
+                    @click="socialLogin"
+                    class="email-button email-button--top"
+                    variant="primary"
+                  >
+                    GET STARTED
+                  </button>
+                </div>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col top-section">
-                <button
-                  @click="socialLogin"
-                  class="email-button email-button--top"
-                  variant="primary"
-                >
-                  GET STARTED
-                </button>
-              </div>
+            <div class="col-12 col-md-6 top-section image-wrapper image-wrapper--laptop">
+              <img
+                style="position: relative"
+                class="laptop"
+                aria-label="laptop"
+                src="@/assets/images/landing_new/laptop.svg"
+                alt="laptop preview"
+              />
             </div>
-          </div>
-          <div class="col-12 col-md-6 top-section image-wrapper image-wrapper--laptop">
-            <img
-              style="position: relative"
-              class="laptop"
-              aria-label="laptop"
-              src="@/assets/images/landing_new/laptop.svg"
-              alt="laptop preview"
-            />
           </div>
         </div>
-      </div>
 
-      <!--NEW WAY-->
-      <div class="new container p-0 new-way">
-        <div class="row new no-gutters">
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon1.svg"
-                class="sub--task"
-                alt="checklist"
-                aria-label="checklist"
-              />
-              <figcaption class="sub">Fully personalized to track your requirements</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon2.svg"
-                class="sub--task"
-                alt="browser"
-                aria-label="browser"
-              />
-              <figcaption class="sub">Customizable interface to view your courses</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon3.svg"
-                class="sub--task"
-                alt="Network"
-                aria-label="network"
-              />
-              <figcaption class="sub">Built-in system to check your progress</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon4.svg"
-                class="sub--task"
-                alt="Starred comment"
-                aria-label="starred comment"
-              />
-              <figcaption class="sub">View course information all in one place</figcaption>
-            </figure>
+        <!--NEW WAY-->
+        <div class="new container p-0 new-way">
+          <div class="row new no-gutters">
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon1.svg"
+                  class="sub--task"
+                  alt="checklist"
+                  aria-label="checklist"
+                />
+                <figcaption class="sub">Fully personalized to track your requirements</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon2.svg"
+                  class="sub--task"
+                  alt="browser"
+                  aria-label="browser"
+                />
+                <figcaption class="sub">Customizable interface to view your courses</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon3.svg"
+                  class="sub--task"
+                  alt="Network"
+                  aria-label="network"
+                />
+                <figcaption class="sub">Built-in system to check your progress</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon4.svg"
+                  class="sub--task"
+                  alt="Starred comment"
+                  aria-label="starred comment"
+                />
+                <figcaption class="sub">View course information all in one place</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
-      </div>
       </div>
 
       <!-- DRAG -->
@@ -160,9 +160,9 @@
           <div class="comment comment-drag">
             <h1 class="head">Plan With Academic Tools</h1>
             <p class="sub-text track-text">
-              <strong>Streamline your semester planning</strong> 
-              with CoursePlan's academic tools, 
-              including a dashboard, progress tracker, and advisor contact list.
+              <strong>Streamline your semester planning</strong>
+              with CoursePlan's academic tools, including a dashboard, progress tracker, and advisor
+              contact list.
             </p>
           </div>
         </div>
@@ -203,9 +203,8 @@
           <div class="comment comment-drag">
             <h1 class="head">Multiple Plans</h1>
             <p class="sub-text multiple-text">
-              <strong>Explore different academic paths</strong> by 
-              creating multiple versions of your four-year plan to find the one that fits you
-              best.
+              <strong>Explore different academic paths</strong> by creating multiple versions of
+              your four-year plan to find the one that fits you best.
             </p>
           </div>
         </div>
@@ -223,9 +222,9 @@
             />
             <h1 class="head">Saved Courses</h1>
             <p class="sub-text saved-text">
-              Easily <strong>save courses for the future</strong> 
-              by adding them to a new or existing collection. View, update, and manage
-              your saved courses anytime on the Save page.
+              Easily <strong>save courses for the future</strong>
+              by adding them to a new or existing collection. View, update, and manage your saved
+              courses anytime on the Save page.
             </p>
           </div>
           <div class="feature-image">
@@ -259,8 +258,7 @@
             />
             <h1 class="head">Personal Notes</h1>
             <p class="sub-text notes-text">
-              <strong>Keep track of important details</strong> by 
-              adding notes and comments while 
+              <strong>Keep track of important details</strong> by adding notes and comments while
               planning your courses.
             </p>
           </div>
@@ -551,7 +549,6 @@ input {
 .hero-cta {
   flex: 2;
   display: flex;
-  
 }
 
 .new-way {
