@@ -8,94 +8,96 @@
 
     <div class="landing top-sec">
       <!--PLAN AHEAD-->
-      <div class="container p-0 m-0">
-        <div class="row top-bar phonepad no-gutters">
-          <div class="col">
-            <div class="row no-gutters top-section">
-              <h1 class="plan-head mt-5">
-                <div>Schedule Smarter</div>
-                <div>Plan Ahead</div>
-              </h1>
-            </div>
-            <div class="row no-gutters top-section">
-              <div class="plan-subhead">
-                <div>
-                  Introducing the <span class="highlight">newest</span> and
-                  <span class="highlight">easiest</span>
+      <div class="container hero">
+        <div class="container p-0 m-0 hero-cta">
+          <div class="row top-bar phonepad no-gutters">
+            <div class="col">
+              <div class="row no-gutters top-section">
+                <h1 class="plan-head mt-5">
+                  <div>Schedule Smarter</div>
+                  <div>Plan Ahead</div>
+                </h1>
+              </div>
+              <div class="row no-gutters top-section">
+                <div class="plan-subhead">
+                  <div>
+                    Introducing the <span class="highlight">newest</span> and
+                    <span class="highlight">easiest</span>
+                  </div>
+                  <div>way to <span class="highlight">plan your courses</span> at Cornell</div>
                 </div>
-                <div>way to <span class="highlight">plan your courses</span> at Cornell</div>
+              </div>
+              <div class="row justify-content-center">
+                <div class="col top-section">
+                  <button
+                    @click="socialLogin"
+                    class="email-button email-button--top"
+                    variant="primary"
+                  >
+                    GET STARTED
+                  </button>
+                </div>
               </div>
             </div>
-            <div class="row justify-content-center">
-              <div class="col top-section">
-                <button
-                  @click="socialLogin"
-                  class="email-button email-button--top"
-                  variant="primary"
-                >
-                  GET STARTED
-                </button>
-              </div>
+            <div class="col-12 col-md-6 top-section image-wrapper image-wrapper--laptop">
+              <img
+                style="position: relative"
+                class="laptop"
+                aria-label="laptop"
+                src="@/assets/images/landing_new/laptop.svg"
+                alt="laptop preview"
+              />
             </div>
-          </div>
-          <div class="col-12 col-md-6 top-section image-wrapper image-wrapper--laptop">
-            <img
-              style="position: relative"
-              class="laptop"
-              aria-label="laptop"
-              src="@/assets/images/landing_new/laptop.svg"
-              alt="laptop preview"
-            />
           </div>
         </div>
-      </div>
 
-      <!--NEW WAY-->
-      <div class="new container p-0 new-way">
-        <div class="row new no-gutters">
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon1.svg"
-                class="sub--task"
-                alt="checklist"
-                aria-label="checklist"
-              />
-              <figcaption class="sub">Fully personalized to track your requirements</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon2.svg"
-                class="sub--task"
-                alt="browser"
-                aria-label="browser"
-              />
-              <figcaption class="sub">Customizable interface to view your courses</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon3.svg"
-                class="sub--task"
-                alt="Network"
-                aria-label="network"
-              />
-              <figcaption class="sub">Built-in system to check your progress</figcaption>
-            </figure>
-          </div>
-          <div class="col tasks">
-            <figure class="figure">
-              <img
-                src="@/assets/images/landing_new/icon4.svg"
-                class="sub--task"
-                alt="Starred comment"
-                aria-label="starred comment"
-              />
-              <figcaption class="sub">View course information all in one place</figcaption>
-            </figure>
+        <!--NEW WAY-->
+        <div class="new container p-0 new-way">
+          <div class="row new no-gutters">
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon1.svg"
+                  class="sub--task"
+                  alt="checklist"
+                  aria-label="checklist"
+                />
+                <figcaption class="sub">Fully personalized to track your requirements</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon2.svg"
+                  class="sub--task"
+                  alt="browser"
+                  aria-label="browser"
+                />
+                <figcaption class="sub">Customizable interface to view your courses</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon3.svg"
+                  class="sub--task"
+                  alt="Network"
+                  aria-label="network"
+                />
+                <figcaption class="sub">Built-in system to check your progress</figcaption>
+              </figure>
+            </div>
+            <div class="col tasks">
+              <figure class="figure">
+                <img
+                  src="@/assets/images/landing_new/icon4.svg"
+                  class="sub--task"
+                  alt="Starred comment"
+                  aria-label="starred comment"
+                />
+                <figcaption class="sub">View course information all in one place</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
@@ -158,9 +160,9 @@
           <div class="comment comment-drag">
             <h1 class="head">Plan With Academic Tools</h1>
             <p class="sub-text track-text">
-              <strong>Streamline your semester planning</strong> <br />
-              with CoursePlan's academic tools, <br />
-              including a dashboard, progress <br />tracker, and advisor contact list.
+              <strong>Streamline your semester planning</strong>
+              with CoursePlan's academic tools, including a dashboard, progress tracker, and advisor
+              contact list.
             </p>
           </div>
         </div>
@@ -201,9 +203,8 @@
           <div class="comment comment-drag">
             <h1 class="head">Multiple Plans</h1>
             <p class="sub-text multiple-text">
-              <strong>Explore different academic paths</strong> by<br />
-              creating multiple versions of your <br />four-year plan to find the one that fits you
-              best.
+              <strong>Explore different academic paths</strong> by creating multiple versions of
+              your four-year plan to find the one that fits you best.
             </p>
           </div>
         </div>
@@ -221,9 +222,9 @@
             />
             <h1 class="head">Saved Courses</h1>
             <p class="sub-text saved-text">
-              Easily <strong>save courses for the future</strong> <br />
-              by adding them to a new or <br />existing collection. View, update, <br />and manage
-              your saved courses <br />anytime on the Save page.
+              Easily <strong>save courses for the future</strong>
+              by adding them to a new or existing collection. View, update, and manage your saved
+              courses anytime on the Save page.
             </p>
           </div>
           <div class="feature-image">
@@ -257,8 +258,7 @@
             />
             <h1 class="head">Personal Notes</h1>
             <p class="sub-text notes-text">
-              <strong>Keep track of important details</strong> by <br />
-              adding notes and comments while <br />
+              <strong>Keep track of important details</strong> by adding notes and comments while
               planning your courses.
             </p>
           </div>
@@ -393,11 +393,9 @@ export default defineComponent({
 }
 
 .top-sec {
-  background: url('@/assets/images/landing_new/top_rect.svg');
   background-repeat: no-repeat;
   background-size: 100% auto;
   overflow: hidden;
-  padding-top: 6.25rem;
 
   @media (max-width: $large-breakpoint) {
     padding-top: 0;
@@ -490,11 +488,14 @@ input {
   width: 100%;
   padding: 1rem 2rem;
   color: $white;
+  transition: all 100ms;
   &:hover,
   &:focus,
   &:active {
-    border-color: #0e6561;
-    background-color: #0e6561;
+    border-color: #13807c;
+    background-color: white;
+    color: #13807c;
+    opacity: 1;
   }
 
   &--top {
@@ -538,18 +539,30 @@ input {
   }
 }
 
+.hero {
+  box-sizing: border-box;
+  min-height: 100vh;
+  background: linear-gradient(#148481 0%, #148481 30%, #fbfbfb 70%, #fbfbfb 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-cta {
+  flex: 2;
+  display: flex;
+}
+
 .new-way {
+  width: 100%;
   margin-top: 0;
+  flex: 1.5;
 }
 
 .new {
   padding: 3.25rem 6.5rem 3rem 6.5rem;
   color: $black;
   display: flex;
-  margin-top: 8rem;
-  max-width: 1600px;
-  margin-left: auto;
-  margin-right: auto;
+  justify-content: center;
 
   @media (max-width: $large-breakpoint) {
     flex-direction: column;
@@ -640,10 +653,7 @@ figure {
   position: absolute;
   top: 0;
   left: 0;
-  width: 100%;
   height: auto;
-  transform: none;
-  left: 0px;
   margin-right: -32px;
   max-width: 100%;
   width: 950px;
@@ -716,7 +726,7 @@ figure {
       margin-top: 450px;
       margin-left: 950px;
       transform: translate(-20px, 200px);
-      width: 800px;
+      width: 600px;
 
       @media (max-width: $large-breakpoint) {
         margin-left: 0;
@@ -727,36 +737,6 @@ figure {
 
       .head {
         margin-bottom: 30px;
-      }
-
-      .sub-text {
-        width: 600px;
-        margin-right: 0;
-        line-height: 1.5;
-
-        @media (max-width: $large-breakpoint) {
-          width: 100%;
-        }
-      }
-    }
-
-    &:has(.track-text) {
-      margin-top: 400px;
-      transform: translateY(-150px);
-
-      @media (max-width: $large-breakpoint) {
-        margin-top: 0;
-        transform: none;
-      }
-    }
-
-    &:has(.multiple-text) {
-      margin-top: 500px;
-      transform: translateY(-100px);
-
-      @media (max-width: $large-breakpoint) {
-        margin-top: 0;
-        transform: none;
       }
     }
 
@@ -781,7 +761,6 @@ figure {
         width: 800px;
         margin-right: 0;
         margin-left: 0;
-        line-height: 1.5;
         white-space: normal;
 
         @media (max-width: $large-breakpoint) {
@@ -789,9 +768,18 @@ figure {
         }
 
         strong {
-          white-space: nowrap;
           display: inline;
         }
+      }
+    }
+
+    &:has(.multiple-text) {
+      margin-top: 500px;
+      transform: translateY(-100px);
+
+      @media (max-width: $large-breakpoint) {
+        margin-top: 0;
+        transform: none;
       }
     }
   }
@@ -997,69 +985,6 @@ html {
   }
 }
 
-.container-fluid.center {
-  margin-bottom: 10vh;
-  margin-top: -10vh;
-
-  &:last-child {
-    margin-bottom: 0;
-  }
-
-  &:has(.semester-text) {
-    margin-bottom: -15vh;
-    margin-top: -20vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-
-  &:has(.generate-text) {
-    margin-bottom: -20vh;
-    margin-top: -25vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-
-  &:has(.saved-text) {
-    margin-bottom: -15vh;
-    margin-top: -20vh;
-
-    @media (max-width: $large-breakpoint) {
-      margin-bottom: -5vh;
-      margin-top: -5vh;
-    }
-  }
-}
-
-.container-fluid.plan:has(.track-text) {
-  margin-bottom: 6rem;
-  margin-top: 10rem;
-}
-
-.container-fluid.plan:has(.multiple-text) {
-  margin-bottom: -20rem;
-  margin-top: 15rem;
-}
-
-.container-fluid.plan:has(.notes-text) {
-  margin-bottom: 2rem;
-  margin-top: 7.5rem;
-
-  @media (max-width: $large-breakpoint) {
-    margin-bottom: 4rem;
-  }
-}
-
-.container-fluid.plan:has(.drag-text) {
-  margin-bottom: 6rem;
-  margin-top: -18rem;
-}
-
 /* Add more specific mobile styling */
 @media (max-width: 768px) {
   .plan-head {
@@ -1135,15 +1060,6 @@ html {
 
   .phonepad {
     padding: 1.5rem;
-  }
-}
-
-/* Make new-way section spacing more responsive */
-.new-way {
-  margin-top: 5vw;
-
-  @media (max-width: $large-breakpoint) {
-    margin-top: 2rem;
   }
 }
 
@@ -1235,7 +1151,7 @@ html {
 }
 
 /* Improve mobile layout for feature text */
-@media (max-width: 1200px) {
+@media (max-width: $large-breakpoint) {
   .tasks {
     display: flex;
     flex-direction: column;
@@ -1260,6 +1176,7 @@ html {
 
   .row.new.no-gutters {
     justify-content: center;
+    align-items: center;
   }
 
   /* Center all feature section text */
@@ -1300,7 +1217,7 @@ html {
 }
 
 /* Specific fix for feature descriptions in the screenshot */
-@media (max-width: 1200px) {
+@media (max-width: $large-breakpoint) {
   /* Add space between features */
   .tasks {
     margin-bottom: 2.5rem;
@@ -1333,7 +1250,6 @@ html {
   gap: 3rem;
   padding: 4rem 2rem;
   margin-bottom: 4rem;
-  overflow: hidden;
   width: 100%;
   overflow: visible;
   position: relative;
@@ -1486,7 +1402,7 @@ html {
 }
 
 /* Hide images on smaller devices */
-@media (max-width: 1200px) {
+@media (max-width: $large-breakpoint) {
   /* Hide all images by default */
   img:not(.sub--task) {
     display: none !important;
@@ -1503,14 +1419,22 @@ html {
   .schedule-centered,
   .container-fluid img:not(.sub--task),
   .feature-section img:not(.sub--task),
-  .drag img:not(.sub--task),
-  .semester img:not(.sub--task) {
+  .drag img:not(.sub--task) {
     display: none !important;
   }
 
   /* Keep task icons visible */
   .tasks img.sub--task {
     display: inline-block !important;
+  }
+
+  .feature-section {
+    justify-content: center;
+  }
+
+  .comment {
+    max-width: 90% !important;
+    flex: 1;
   }
 }
 
