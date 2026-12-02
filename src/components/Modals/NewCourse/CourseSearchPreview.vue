@@ -249,4 +249,21 @@ export default defineComponent({
     min-height: 0;
   }
 }
+
+// The preview is a fixed 48rem wide, so the BottomBar's 40/60 split leaves each info column
+// ~134px, which is about the width of "SP26 Lecture Information"; the label wraps and offsets its row.
+// A 45/55 split (~153px columns) keeps it on one line. Applies only where the panes sit side by side
+// (BottomBarCourse stacks them at full width up to $large-breakpoint), and only inside the preview,
+// so the BottomBar keeps its own split. The extra class outranks BottomBarCourse's scoped selectors.
+@media only screen and (min-width: $large-breakpoint + 1px) {
+  .course-search-preview .course-search-preview-body {
+    .bottombarcourse-bar-info {
+      width: 45%;
+    }
+
+    .bottombarcourse-bar-details {
+      width: 55%;
+    }
+  }
+}
 </style>
